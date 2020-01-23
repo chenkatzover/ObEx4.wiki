@@ -14,7 +14,7 @@ and 3 interfaces: graph, node_data, edge_data. -you can read more about this int
 
 gameClient:
 
-contains 6 classes: Fruit,MyGameGUI,AutoAlgo,Range,Robot,SimpleGameClient.
+contains 7 classes: Fruit,MyGameGUI,AutoAlgo,Robot,DBinfo,KML_Logger,main.
 
 Tests:
 
