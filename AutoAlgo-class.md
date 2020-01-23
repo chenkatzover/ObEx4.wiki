@@ -1,5 +1,10 @@
-public void runGameAuto () - running the automatic game.
 
-private void moveRobots() - move the robots at the auto game.
+public void init_Robots_auto ()- locate the first robots when the game starts.
 
-public void init_Robots_auto ()- choose the robots first locations.
+public synchronized void play_game ()- send every time the robots to move.
+
+public void moveAutomaticallyRobots()- move the robots while the game is running.
+
+
+
+
